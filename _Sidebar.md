@@ -1,5 +1,5 @@
 * [Home](https://github.com/Fraternalilab/VCAb/wiki)
 * [Query Input](https://github.com/Fraternalilab/VCAb/wiki/Query-Input)
 * [Antibody Information](https://github.com/Fraternalilab/VCAb/wiki/Antibody-Information)
-* [Structural and Sequence coverage viewer](https://github.com/Fraternalilab/VCAb/wiki/3D-structural-Sequence-coverage-viewer)
+* [Structural and Sequence coverage viewer](https://github.com/Fraternalilab/VCAb/wiki/Structural-and-Sequence-coverage-viewer)
 * [Interactive residues selection](https://github.com/Fraternalilab/VCAb/wiki/Interactive-residues-selection)
