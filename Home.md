@@ -16,7 +16,7 @@ As indicated in the navigation bar, three pages are available in VCAb.
 
 ## The search page
 
-The search page can be divided into 4 panels: the [[Query Input]] panel, [[Antibody Information]] panel, [[3D Structural and Sequence coverage viewer]] and [[Interactive residues selection]] panel.
+The search page can be divided into 4 panels: the [[Query Input]] panel, [[Antibody Information]] panel, [[Structural and Sequence coverage viewer]] and [[Interactive residues selection]] panel.
 
 [[images/search_page.png]]
 
