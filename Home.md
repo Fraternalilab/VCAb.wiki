@@ -5,7 +5,7 @@ VCAb is an human antibody structural database, collecting antibodies with the st
 VCAb is now available [online](https://fraternalilab.kcl.ac.uk/VCAb/). Users can search for the antibodies of their interest, then view and inspect the annotation and structures of them.
 
 # The layout of VCAb webpage
-As indicated in the navigation bar, there pages are available in VCAb.
+As indicated in the navigation bar, three pages are available in VCAb.
 1. <a href="#search">The search page</a>
 1. <a href="#statistics">The statistics page</a>
 1. <a href="#search">The download page</a>
@@ -13,7 +13,6 @@ As indicated in the navigation bar, there pages are available in VCAb.
 [[images/nav_bar.png]]
 
 <a name="search" />
-
 ## The search page
 
 The search page can be divided into 4 panels: the query input panel, antibody information panel, 3D structural / sequence coverage viewer and interactive residues selection panel.
@@ -23,14 +22,12 @@ The search page can be divided into 4 panels: the query input panel, antibody in
 ![](images/struc_view_demo.gif)
 
 <a name="statistics" />
-
 ## The statistics page
 
 This page summarizes the statistics of available antibodies in current released version of VCAb. You can view the statistics by different standard: isotype, light chain type and structural coverage. Multiple standards can be selected at the same time.
 ![](images/statistics_demo.gif)
 
 <a name="downloads" />
-
 ## The download page
 
 In this page, the user can download the annotations for all the antibodies in VCAb.
