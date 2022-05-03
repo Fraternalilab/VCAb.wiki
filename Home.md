@@ -1,4 +1,6 @@
-[[images/VCAb_logo.png]]
+<p align="center"> [[images/VCAb_logo.png]] </p>
+
+__V and C region bearing antibody database__
 
 VCAb is an human antibody structural database, collecting antibodies with the structure covering both V and C region. Antibodies in VCAb are clearly annotated with isotype, light chain type, structural coverage, and information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface.
 
@@ -33,5 +35,9 @@ This page summarizes the statistics of available antibodies in current released 
 ## The download page
 
 In this page, the user can download the annotations for all the antibodies in VCAb.
+
+# Data source of VCAb
+
+SAbDab,etc.
 
 
