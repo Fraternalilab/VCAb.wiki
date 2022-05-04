@@ -32,7 +32,7 @@
 
 ## Query by CH1-CL interface similarity
 
-<p align="center"> <images/ch1_cl_query_input_demo.gif width = 680px> </p>
+<p align="center"> <src="images/ch1_cl_query_input_demo.gif" width = 680px> </p>
 
 <p align="center">[[images/ch1_cl_interface_similarity_search_result.png | width = 680px]] </p>
 
