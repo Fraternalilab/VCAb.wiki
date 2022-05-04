@@ -12,7 +12,7 @@
 
 ## Query by antibody features
 
-[[images/features_query.png]]
+<p align="center">[[images/features_query.png | width = 680px]] </p>
 
 <a name="seq" />
 
@@ -20,13 +20,13 @@
 
 #### Search individual sequence
 
-[[images/sequence_query_individual_unpaired.png]]
+<p align="center">[[images/sequence_query_individual_unpaired.png| width = 680px]] </p>
 
-[[images/sequence_query_individual_paired.png]]
+<p align="center">[[images/sequence_query_individual_paired.png| width = 680px]] </p>
 
 #### Search sequences in batch
 
-[[images/sequence_query_in_batch.png]]
+<p align="center">[[images/sequence_query_in_batch.png| width = 680px]] </p>
 
 <a name="ch1_cl" />
 
@@ -34,6 +34,6 @@
 
 ![](images/ch1_cl_query_input_demo.gif)
 
-[[images/ch1_cl_interface_similarity_search_result.png]]
+<p align="center">[[images/ch1_cl_interface_similarity_search_result.png | width = 680px]] </p>
 
 
