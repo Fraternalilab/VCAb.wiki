@@ -18,13 +18,13 @@
 
 ## Query by sequence
 
-#### Search individual sequence
+### Search individual sequence
 
 <p align="center">[[images/sequence_query_individual_unpaired.png| width = 680px]] </p>
 
 <p align="center">[[images/sequence_query_individual_paired.png| width = 680px]] </p>
 
-#### Search sequences in batch
+### Search sequences in batch
 
 <p align="center">[[images/sequence_query_in_batch.png| width = 680px]] </p>
 
