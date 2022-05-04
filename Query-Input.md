@@ -7,7 +7,7 @@
 
 ## Query by PDB ID
 
-[[images/pdb_query.png | width = 100px]]
+[[images/pdb_query.png | width = 450px]]
 
 <a name="feature" />
 
