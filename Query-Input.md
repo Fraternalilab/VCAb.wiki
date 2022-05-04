@@ -7,13 +7,13 @@
 
 ## Query by PDB ID
 
-[[images/pdb_query]]
+[[images/pdb_query.png]]
 
 <a name="feature" />
 
 ## Query by antibody features
 
-[[images/features_query]]
+[[images/features_query.png]]
 
 <a name="seq" />
 
@@ -21,9 +21,13 @@
 
 #### Search individual sequence
 
-[[images/sequence_query_individual_unpaired]]
+[[images/sequence_query_individual_unpaired.png]]
 
-[[images/sequence_query_individual_paired]]
+[[images/sequence_query_individual_paired.png]]
+
+#### Search sequences in batch
+
+[[images/sequence_query_in_batch.png]]
 
 <a name="ch1_cl" />
 
