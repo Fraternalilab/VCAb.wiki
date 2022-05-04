@@ -6,8 +6,7 @@
 <a name="pdb" />
 
 ## Query by PDB ID
-
-[[images/pdb_query.png | width = 600px]]
+<p align="center">[[images/pdb_query.png | width = 680px]] </p>
 
 <a name="feature" />
 
