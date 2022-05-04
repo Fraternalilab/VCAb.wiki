@@ -7,7 +7,7 @@
 
 ## Query by PDB ID
 
-[[images/pdb_query.png]]
+[[images/pdb_query.png | height = 10px]]
 
 <a name="feature" />
 
@@ -35,6 +35,6 @@
 
 ![](images/ch1_cl_query_input_demo.gif)
 
-[[images/ch1_cl_interface_similarity_search_result]]
+[[images/ch1_cl_interface_similarity_search_result.png]]
 
 
