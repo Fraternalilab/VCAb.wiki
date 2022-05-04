@@ -6,7 +6,7 @@ VCAb is an human antibody structural database, collecting antibodies with the st
 
 VCAb is now available [online](https://fraternalilab.kcl.ac.uk/VCAb/). Users can search for antibodies of their interest, then view and inspect the annotation and structures of them interactively.
 
-If you are interested in the generation process of VCAb, please go to [[Data sources of VCAb]]
+If you are interested in the generation process of VCAb, please go to [[Data sources of VCAb]].
 
 # The layout of VCAb webpage
 As indicated in the navigation bar, four pages are available in VCAb.
