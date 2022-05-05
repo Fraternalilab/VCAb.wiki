@@ -1,5 +1,3 @@
-# Antibody Information
-
 The Antibody Information panel displays the search results given the input specified in the Query panel. Central to the panel is a tabulated list of VCAb entries in the search output. 
 
 * Selecting the button 'Show' will display the selected VCAb structure in the structure viewer on the top right panel, and populate CH1-CL interface and disulphide bond annotations in the bottom right panel.
