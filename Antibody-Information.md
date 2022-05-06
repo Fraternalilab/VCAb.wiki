@@ -43,6 +43,7 @@ The Antibody Information panel displays the search results given the input speci
 | H_coordinate_seq | VCAb | Sequence with ATOM coordinates found in the heavy chain in the PDB file. | 
 | L_seq | PDBe API | Author-submitted sequence of the Light chain queried from the PDBe Application Programming Interface (API). |
 | L_coordinate_seq | VCAb | Sequence with ATOM coordinates found in the light chain in the PDB file. | 
+| special_cases | VCAb | (*true/false*) indicates whether the listed structure is a special case (domain-swapped antibody). | 
 | iden_code | VCAb | Format: pdb_HL, where 'pdb' is the PDB identifier, and 'H' and 'L' are the first listed heavy and light chains in columns Hchain and Lchain for this given entry respectively. |
 | Htype | VCAb | Heavy chain isotype and allele for the best-scoring BLAST alignment between the CH sequence and the IMGT reference allele set. The percentage identity from BLAST is also given. | 
 | Ltype | VCAb | Light chain type and allele for the best-scoring BLAST alignment between the CL sequence and the IMGT reference allele set. The percentage identity from BLAST is also given. |
