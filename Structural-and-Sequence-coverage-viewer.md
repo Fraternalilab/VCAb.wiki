@@ -21,7 +21,7 @@ Please see the demonstration below.
 
 ## Sequence Coverage Viewer
 
-By selecting the "Sequence Coverage" tab, you would be able to see something like this:
+By first hitting the "Show" button in the table, then selecting the "Sequence Coverage" tab, you would be able to see something like this:
 
 <p align="center">[[images/seq_cov_viewer.png | width = 680px]] </p>
 
