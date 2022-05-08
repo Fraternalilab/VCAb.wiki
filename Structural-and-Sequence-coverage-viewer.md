@@ -25,7 +25,7 @@ By selecting the "Sequence Coverage" tab, you would be able to see something lik
 
 <p align="center">[[images/seq_cov_viewer.png | width = 680px]] </p>
 
-Here, "atomic corrdinate (HC)" refers to the sequence of heavy chain constant region, directly extracted from PDB file. "authour-submitted sequence (HC)" is the heavy chain constant region sequence downloaded from PDBe API. And in the third row, the reference sequence labeled with the domain (region) name is specified. In some cases, the sequence coverage for the atomic sequence and author-submitted sequence differs, like the example shown below (7c2l_HL). 
+Here, "atomic corrdinate (HC)" refers to the sequence of heavy chain constant region, directly extracted from PDB file. "authour-submitted sequence (HC)" is the heavy chain constant region sequence downloaded from PDBe API. And in the third row, the matched reference allele labeled with the domain (region) name is specified. In some cases, the sequence coverage for the atomic sequence and author-submitted sequence differs, like the example shown below (7c2l_HL). 
 
 <p align="center">[[images/seq_cov_2.png | width = 680px]] </p>
 
