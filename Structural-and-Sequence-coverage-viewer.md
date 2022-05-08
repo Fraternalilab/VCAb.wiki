@@ -5,7 +5,7 @@
 
 ## Structure Viewer
 
-The structural viewer has two modes. By default, only the H-L chain pair of the antibody indicated in the iden_code would be shown. By ticking the "View all the chains with the same PDB ID" to enable the visualization of other chains, such as antigen chain(s) (if any) or other ligand(s) (if any). You can also tick the box ("Zoom in to the heavy-light chain pair of the selected VCAb entry" to focus on the H-L chain pair under this mode.
+The structural viewer has two modes. 1. By default, only the H-L chain pair of the antibody indicated in the iden_code would be shown. 2. By ticking the "View all the chains with the same PDB ID", the visualization of other chains is enabled, such as antigen chain(s) (if any) or other ligand(s) (if any). You can also tick the box ("Zoom in to the heavy-light chain pair of the selected VCAb entry" to focus on the H-L chain pair under this mode.
 
 The coloring scheme is listed below the viewer.
 
