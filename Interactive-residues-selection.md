@@ -1,5 +1,5 @@
 1. <a href="#interface">The selection of CH1-CL interface residues</a>
-1. <a href="#seq_cov">The selection of cystenines possibly involved in the disulfide bond</a>
+1. <a href="#seq_cov">The selection of cysteines possibly involved in the disulphide bond</a>
 
 <a name="interface" />
 
@@ -11,7 +11,7 @@ You can select single/multiple CH1-CL interface residue(s), and the correspondin
 
 <a name="seq_cov" />
 
-## The selection of cystenines possibly involved in the disulfide bond
+## The selection of cysteines possibly involved in the disulphide bond
 
 You can select single/multiple cysteine pair(s), and the corresponding cysteine pair(s) would be highlighted in the 3D structure viewer. An option to zoom in to selected pair(s) and to clear all the selected pair(s) are provided.
 
