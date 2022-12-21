@@ -1,5 +1,5 @@
 * [Home](https://github.com/Fraternalilab/VCAb/wiki)
-* [Data sources of VCAb](https://github.com/Fraternalilab/VCAb/wiki/Data-sources-of-VCAb)
 * [Query Input](https://github.com/Fraternalilab/VCAb/wiki/Query-Input)
 * [Antibody Information](https://github.com/Fraternalilab/VCAb/wiki/Antibody-Information)
-* [Interactive-3D-Structure-Viewer-and-Sequence-Viewer](https://github.com/Fraternalilab/VCAb/wiki/Interactive-3D-Structure-Viewer-and-Sequence-Viewer)
+* [Interactive 3D Structure Viewer and Sequence Viewer](https://github.com/Fraternalilab/VCAb/wiki/Interactive-3D-Structure-Viewer-and-Sequence-Viewer)
+* [Data sources of VCAb](https://github.com/Fraternalilab/VCAb/wiki/Data-sources-of-VCAb)
