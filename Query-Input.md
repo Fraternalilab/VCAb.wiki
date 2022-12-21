@@ -30,7 +30,7 @@ The structural hits will be ranked by considering the average percentage identit
 
 ### Search sequences in batch
 
-<p align="center">[[images/sequence_query_in_batch.png| width = 680px]] </p>
+<p align="center">[[images/sequence_query_in_batch.png| width = 880px]] </p>
 
 User can upload the fasta file containing multiple sequence for search (200 seqs maximum). Example fasta files for both paired and unpaired searching mode are provided to the user, user can click the link to load the example file and search.
 
