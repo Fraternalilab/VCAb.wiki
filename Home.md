@@ -2,7 +2,7 @@
 
 ___V and C region bearing antibody database___
 
-VCAb is an antibody structural database, collecting __human__ antibodies with __structure covering both V and C region__. Antibodies in VCAb are clearly annotated with isotype, light chain type, structural coverage, and information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface.
+VCAb is a web application to investigate antibody isotypes structural features, collecting antibodies with __structure covering both V and C region__. Antibodies in VCAb are clearly annotated with isotype, light chain type, structural coverage, and information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface.
 
 VCAb is now available [online](https://fraternalilab.kcl.ac.uk/VCAb/). Users can search for antibodies of their interest, then view and inspect annotations and structures of them interactively.
 
@@ -21,7 +21,7 @@ As indicated in the navigation bar, four pages are available in VCAb.
 
 ## The search page
 
-In this page, the user can query the database, view the antibody information and inspect the antibody structures interactively. The search page can be divided into 4 panels: the [[Query Input]] panel, [[Antibody Information]] panel, [[Structural and Sequence coverage viewer]] and [[Interactive residues selection]] panel (Please click on the corresponding link for details).
+In this page, the user can query the database, view the antibody information and inspect the antibody structures interactively. The search page can be divided into 3 panels: the [[Query Input]] panel, [[Antibody Information]] panel, and [[Interactive 3D Structure Viewer & Sequence Viewer]] (Please click on the corresponding link for details).
 
 [[images/search_page.png]]
 
@@ -30,14 +30,14 @@ In this page, the user can query the database, view the antibody information and
 
 ## The statistics page
 
-This page summarizes the statistics of available antibodies in current released version of VCAb. You can view the statistics by different standard: isotype, light chain type and structural coverage. Multiple standards can be selected at the same time.
+This page summarizes the statistics of available antibodies in current released version of VCAb. You can view the statistics by different standard: species, isotype, light chain type and structural coverage. Multiple standards can be selected at the same time.
 ![](images/statistics_demo.gif)
 
 <a name="download" />
 
 ## The download page
 
-In this page, you can download the annotations for all the antibodies in VCAb. Besides, another table is also provided, including unusual antibodies of which are not included into the official VCAb database. Mostly, these unusual antibodies are antibodies including only the V region but not the C region. There are other cases of "unnatural" ones. For example, 7vsw is an engineered antibody, replaced both CH1 and CL domains with CH3 domains, thus can't be classified into "Fab" or "full antibody" category.
+In this page, you can download the annotations for all the antibodies in VCAb. All the sequence in VCAb of both V and C regions are numbered under IMGT scheme, using [ANARCI_vc](https://github.com/Fraternalilab/ANARCI_vc), a package modified from [ANARCI](https://github.com/oxpig/ANARCI) to enable both V and C numbering. All the numbered sequence in VCAb can be downloaded here.
 
 <a name="about" />
 
