@@ -1,7 +1,7 @@
 [[images/generation_flow_chart.png]]
 The process of the generation of VCAb is shown above. During this process, several data sources are applied:
 1. <a href="#pdb">PDB (Protein Data Bank)</a>
-1. <a href="#anrci_vc" ANARCI_vc </a>
+1. <a href="#anrci_vc">ANARCI_vc </a>
 1. <a href="#imgt">IMGT</a>
 1. <a href="#blast">BLAST</a>
 1. <a href="#popscomp">POPScomp</a>
