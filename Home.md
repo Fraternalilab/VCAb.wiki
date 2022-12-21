@@ -1,6 +1,6 @@
 <p align="center"> [[images/VCAb_logo.png]] </p>
 
-___V and C region bearing antibody database___
+___V and C region bearing antibody Web Interface___
 
 VCAb is a web application to investigate antibody isotypes structural features, collecting antibodies with __structure covering both V and C region__. Antibodies in VCAb are clearly annotated with isotype, light chain type, structural coverage, and information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface.
 
@@ -21,7 +21,7 @@ As indicated in the navigation bar, four pages are available in VCAb.
 
 ## The search page
 
-In this page, the user can query the database, view the antibody information and inspect the antibody structures interactively. The search page can be divided into 3 panels: the [[Query Input]] panel, [[Antibody Information]] panel, and [[Interactive 3D Structure Viewer & Sequence Viewer]] (Please click on the corresponding link for details).
+In this page, the user can query the database, view the antibody information and inspect the antibody structures interactively. The search page can be divided into 3 panels: the [[Query Input]] panel, [[Antibody Information]] panel, and [[Interactive 3D Structure Viewer and Sequence Viewer]] (Please click on the corresponding link for details).
 
 [[images/search_page.png]]
 
