@@ -2,7 +2,7 @@
 
 ___V and C region bearing antibody Web Interface___
 
-VCAb is a web application to investigate antibody isotypes structural features, collecting antibodies with __structure covering both V and C region__. Antibodies in VCAb are clearly annotated with isotype, light chain type, structural coverage, and information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface.
+VCAb is a web application to investigate antibody isotypes structural features, bridging antibody sequence repertoire acquired via next generation sequencing to the available antibody structural space of __structures covering both V and C region__. Antibodies in VCAb are clearly annotated with isotype, light chain type, structural coverage, and information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface.
 
 VCAb is now available [online](https://fraternalilab.kcl.ac.uk/VCAb/). Users can search for antibodies of their interest, then view and inspect annotations and structures of them interactively.
 
