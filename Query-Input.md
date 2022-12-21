@@ -7,13 +7,13 @@
 <a name="pdb" />
 
 ## Query by PDB ID
-<p align="center">[[images/pdb_query.png | width = 680px]] </p>
+<p align="center">[[images/pdb_query.png | width = 380px]] </p>
 
 <a name="feature" />
 
 ## Query by antibody features
 
-<p align="center">[[images/features_query.png | width = 680px]] </p>
+<p align="center">[[images/features_query.png | width = 880px]] </p>
 
 <a name="seq" />
 
