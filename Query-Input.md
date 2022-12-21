@@ -2,6 +2,7 @@
 1. <a href="#feature">Query by antibody features</a>
 1. <a href="#seq">Query by sequence</a>
 1. <a href="#ch1_cl">Query by CH1-CL interface similarity</a>
+1. <a href="#reper">Query by uploading repertoire file</a>
 
 <a name="pdb" />
 
@@ -36,4 +37,7 @@
 
 <p align="center">[[images/ch1_cl_interface_similarity_search_result.png | width = 680px]] </p>
 
+<a name="reper" />
+
+## Query by uploading repertoire file
 
