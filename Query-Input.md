@@ -20,14 +20,21 @@
 ## Query by sequence
 
 ### Search individual sequence
-
+#### Unpaired sequence
 <p align="center">[[images/sequence_query_individual_unpaired.png| width = 680px]] </p>
+The structural hits will be ranked by the Percentage Identity to the inputted sequence.
 
+#### Paired sequence
 <p align="center">[[images/sequence_query_individual_paired.png| width = 680px]] </p>
+The structural hits will be ranked by considering the average percentage identity of both heavy and light chains inputted. Percentage identity to both heavy and light chain will be listed seperately.
 
 ### Search sequences in batch
 
 <p align="center">[[images/sequence_query_in_batch.png| width = 680px]] </p>
+
+User can upload the fasta file containing multiple sequence for search (200 seqs maximum). Example fasta files for both paired and unpaired searching mode are provided to the user, user can click the link to load the example file and search.
+
+Note: In the paired mode, in order to indicate the paired heavy-light chain sequences, the title for the fasta sequence must be in this format: __AbName__-__HorL__, where __AbName__ is the name for the H-L pair, __HorL__ can only be the letter of "H" or "L" (case sensitive).
 
 <a name="ch1_cl" />
 
