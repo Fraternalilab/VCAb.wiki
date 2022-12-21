@@ -6,7 +6,7 @@ VCAb is a web application to investigate antibody isotypes structural features, 
 
 VCAb is now available [online](https://fraternalilab.kcl.ac.uk/VCAb/). Users can search for antibodies of their interest, then view and inspect annotations and structures of them interactively.
 
-If you are interested in the generation process of VCAb, please go to [[Data sources of VCAb]].
+If you are interested in the generation process of VCAb, please go to [[Generation of VCAb]].
 
 # The layout of VCAb webpage
 As indicated in the navigation bar, four pages are available in VCAb.
