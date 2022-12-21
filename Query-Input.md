@@ -34,7 +34,7 @@ The structural hits will be ranked by considering the average percentage identit
 
 User can upload the fasta file containing multiple sequence for search (200 seqs maximum). Example fasta files for both paired and unpaired searching mode are provided to the user, user can click the link to load the example file and search.
 
-Note: In the paired mode, in order to indicate the paired heavy-light chain sequences, the title for the fasta sequence must be in this format: __AbName__-__HorL__, where __AbName__ is the name for the H-L pair, __HorL__ can only be the letter of "H" or "L" (case sensitive).
+__Note:__ In the paired mode, in order to indicate the paired heavy-light chain sequences, the title for the fasta sequence must be in this format: ___AbName___-___HorL___, where ___AbName___ is the name for the H-L pair, ___HorL___ can only be the letter of "H" or "L" (case sensitive). The paired sequence must contain the same ___AbName___, with only one H chain and one L chain.
 
 <a name="ch1_cl" />
 
@@ -48,3 +48,4 @@ Note: In the paired mode, in order to indicate the paired heavy-light chain sequ
 
 ## Query by uploading repertoire file
 
+<p align="center">[[images/repertoire_search_input.png | width = 680px]] </p>
