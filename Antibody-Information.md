@@ -12,7 +12,7 @@ Antibody Information panel contains four tabs:
 
 The Antibody Information tab displays the search results given the input specified in the Query panel. Central to the panel is a tabulated list of VCAb entries in the search output. 
 
-* Selecting the button 'Show' will display the selected VCAb structure in the structure viewer on the top right panel, and enable the other three tabs in the panel (Fab H-L contact map, H-L interface residues, Disulfide Bond) and tabs in the[[Interactive 3D Structure Viewer and Sequence Viewer]] panel.
+* Selecting the button 'Show' will display the selected VCAb structure in the structure viewer on the top right panel, and enable the other three tabs in the panel (Fab H-L contact map, H-L interface residues, Disulfide Bond) and tabs in the [[Interactive 3D Structure Viewer and Sequence Viewer]] panel.
 * By default only some annotations are displayed in the table. You can search and select additional columns to be displayed (see below for a full description of the columns included in the database),
 * If you query VCAb using the 'Sequence' tab in the Query panel, you will have additional functionalities to further filter the search results by isotype, structural coverage etc.
 * You can download the search results as a zip file containing a comma separated value (CSV) file with the search results. Alternatively, you can select the option next to the button to download all entries in the search results in PDB format. 
@@ -66,7 +66,7 @@ All the values of columns in __bold__ are acquired from [PDBeAPI](https://www.eb
 
 <a name="contact_map" />
 
-##Fab H-L contact map
+## Fab H-L contact map
 
 <p align="center">[[images/contact_map_panel.png | width = 680px]] </p>
 
