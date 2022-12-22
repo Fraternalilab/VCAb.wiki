@@ -52,11 +52,18 @@ __Note:__ In the paired mode, in order to indicate the paired heavy-light chain 
 
 ### Upload Files
 
-User can upload the repertoire files to VCAb through the following methods:
-* Click the "Browse..." button to upload file from your local computer
-* Paste a http address of the repertoire file
+User can upload the repertoire files to VCAb through the following methods: (Please note: to re-upload the repertoire file, please click the "Clear uploaded repertoire file/url" button to clear the previous uploaded file first.)
 
-Please note: to re-upload the repertoire file, please click the "Clear uploaded repertoire file/url" button.
+* Click the "Browse..." button to upload file from your local computer
+* Paste a http address of the repertoire file to the box of "Or input a http address for repertoire file here:"
+* Send the result calculated by [BRepertoire](https://mabra.biomed.kcl.ac.uk/BRepertoire_7/) in the "property calculations" panel of the "Analysis" page to VCAb. 
+<p align="center">[[images/BRepertoire_property_calculation_panel.png | width = 980px]] </p>
+<p align="center"> Figure above: The "property calculation" panel of the "Analysis" page </p>
+<p align="center">[[images/BRepertoire_go_to_VCAb.png | width = 980px]] </p>
+<p align="center"> Figure above: Click the "Structure analysis" option, and click the button of "Send to VCAb for mapping to antibody structures" to send the table from BRepertoire to VCAb.
+<p align="center">[[images/VCAb_from_BRepertoire.png | width = 980px]] </p>
+<p align="center"> Figure above: The BRepertoire page is redirected to VCAb, with the repertoire file from BRepertoire loaded.
+
 
 ### Select the format of the repertoire file
 
