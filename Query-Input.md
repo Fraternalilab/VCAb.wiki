@@ -64,9 +64,10 @@ VCAb support the following format of repertoire file: [AIRR](https://docs.airr-c
 
 For the customized file, after the user upload the repertoire file and select the __Customized__ option as the format, a panel below would be shown:
  * When the user select the __Unpaired chains__ as the searching mode
- <p align="center">[[images/reper_cus_unpaired.png | width = 680px]] </p>
+ <p align="center">[[images/reper_cus_unpaired.png | width = 360px]] </p>
+
  * When the user select the __Paired H-L chains__ as the searching mode
- <p align="center">[[images/reper_cus_paired.png | width = 680px]] </p>
+ <p align="center">[[images/reper_cus_paired.png | width = 360px]] </p>
  
-&nbsp;&nbsp;&nbsp;__Choose column(s) holding amino acid sequences:__
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__Choose column(s) holding amino acid sequences:__
 
