@@ -75,5 +75,15 @@ ___Choose column(s) holding amino acid sequences:___
 <ul>
 You can choose one or multiple column(s) holding amino acid sequence here. If multiple columns are choosen, the program will automatically concatenate sequence fragments in these columns into one sequence, and use this sequence for BLAST.This is useful if in the repertoire file, sequences are truncated into fragments of frameworks and CDRs, or fragments of V and C regions.
 <br> <br>
-Note: When multiple columns are selected, the concatenation of fragments depends on the order of the column names you inputed. For example, in the figure above, the sequence used for BLAST search would be fwr1 + cdr1 + fwr2 + cdr2 + fwr3 + cdr3 + fwr4.
+Note: When multiple columns are selected, the concatenation of fragments depends on the <b>order</b> of the column names you inputed. For example, in the figure above, the sequence used for BLAST search would be fwr1 + cdr1 + fwr2 + cdr2 + fwr3 + cdr3 + fwr4.
+</ul>
+
+___Choose column indicating the identity of the chain (IGH/IGK/IGL):___
+<ul>
+This column should indicate whether each chain is heavy or light chain. The value of this column can only be one of these: IGH, IGK, IGL. Otherwise thesearch can't be proceed, or the result is inaccurate.
+</ul>
+
+___Choose column indicating cell_id/barcode:___
+<ul>
+This value is only needed in the <b>paired</b> search mode. This column should hold values unique for each cell (e.g. cell ID or barcode). If one cell contain only one H and one L chain, then the H-L chain is considered paired and will be inputted into the pipeline for searching.
 </ul>
