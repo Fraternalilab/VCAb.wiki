@@ -1,1 +1,0 @@
-![](images/struc_view_demo.gif)
