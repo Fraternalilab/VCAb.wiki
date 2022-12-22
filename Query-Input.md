@@ -71,8 +71,9 @@ After the user upload the repertoire file & select the __Customized__ option as 
  * When the user select the __Paired H-L chains__ as the searching mode
  <p align="center">[[images/reper_cus_paired.png | width = 360px]] </p>
  
-<ul>___Choose column(s) holding amino acid sequences:___<br>
+___Choose column(s) holding amino acid sequences:___
+<ul>
 You can choose one or multiple column(s) holding amino acid sequence here. If multiple columns are choosen, the program will automatically concatenate sequence fragments in these columns into one sequence, and use this sequence for BLAST.This is useful if in the repertoire file, sequences are truncated into fragments of frameworks and CDRs, or fragments of V and C regions.
-
+<br> <br>
 Note: When multiple columns are selected, the concatenation of fragments depends on the order of the column names you inputed. For example, in the figure above, the sequence used for BLAST search would be fwr1 + cdr1 + fwr2 + cdr2 + fwr3 + cdr3 + fwr4.
 </ul>
