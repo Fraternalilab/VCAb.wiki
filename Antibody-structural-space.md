@@ -1,5 +1,5 @@
 [[images/generation_flow_chart.png]]
-The process of the assembling of antibody structural space in VCAb is shown above. Please notice all the structures are __experimental__ structures containing __both V and C regions__. During this process, several data sources are applied:
+The process of the assembling of antibody structural space in VCAb is shown above. Please notice all the structures are __experimental__ structures containing __both V and C regions__. During this process, several data sources/tools are applied:
 1. <a href="#pdb">PDB (Protein Data Bank)</a>
 1. <a href="#anrci_vc">ANARCI_vc </a>
 1. <a href="#imgt">IMGT</a>

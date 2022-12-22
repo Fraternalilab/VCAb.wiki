@@ -49,3 +49,24 @@ __Note:__ In the paired mode, in order to indicate the paired heavy-light chain 
 ## Query by uploading repertoire file
 
 <p align="center">[[images/repertoire_search_input.png | width = 980px]] </p>
+
+### Upload Files
+
+User can upload the repertoire files to VCAb through the following methods:
+* Click the "Browse..." button to upload file from your local computer
+* Paste a http address of the repertoire file
+
+Please note: to re-upload the repertoire file, please click the "Clear uploaded repertoire file/url" button.
+
+### Select the format of the repertoire file
+
+VCAb support the following format of repertoire file: [AIRR](https://docs.airr-community.org/en/stable/),[Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger), and customized format. Example files for these three formats are provided, and user can view these files by clicking the corresponding link in the __Upload repertoire table__ section on the web page.
+
+For the customized file, after the user upload the repertoire file and select the __Customized__ option as the format, a panel below would be shown:
+ * When the user select the __Unpaired chains__ as the searching mode
+ <p align="center">[[images/reper_cus_unpaired.png | width = 680px]] </p>
+ * When the user select the __Paired H-L chains__ as the searching mode
+ <p align="center">[[images/reper_cus_paired.png | width = 680px]] </p>
+ 
+&nbsp;&nbsp;&nbsp;__Choose column(s) holding amino acid sequences:__
+
