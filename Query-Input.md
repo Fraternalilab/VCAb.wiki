@@ -62,12 +62,16 @@ Please note: to re-upload the repertoire file, please click the "Clear uploaded 
 
 VCAb support the following format of repertoire file: [AIRR](https://docs.airr-community.org/en/stable/),[Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger), and customized format. Example files for these three formats are provided, and user can view these files by clicking the corresponding link in the __Upload repertoire table__ section on the web page.
 
-For the customized file, after the user upload the repertoire file and select the __Customized__ option as the format, a panel below would be shown:
+For the customized file, it can be any repertoire file format, as long as it contains columns providing these information: amino acid sequence, chain type of the sequence (indicated by the value of IGH/IGK/IGL). Under the __paired__ searching mode, column indicating the cell barcode should also be provided.
+
+After the user upload the repertoire file & select the __Customized__ option as the format, a panel below would be shown:
  * When the user select the __Unpaired chains__ as the searching mode
- <p align="center">[[images/reper_cus_unpaired.png | width = 360px]] </p>
+ <p align="center">[[images/reper_cus_unpaired.png | width = 300px]] </p>
 
  * When the user select the __Paired H-L chains__ as the searching mode
  <p align="center">[[images/reper_cus_paired.png | width = 360px]] </p>
  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__Choose column(s) holding amino acid sequences:__
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___Choose column(s) holding amino acid sequences:___
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You can choose one or multiple column(s) holding amino acid sequence here. If multiple columns are choosen, the program will automatically concatenate sequence fragments in these columns into one sequence, and use this sequence for BLAST.This is useful if in the repertoire file, sequences are truncated into fragments of frameworks and CDRs, or fragments of V and C regions.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note: When multiple columns are selected, the concatenation of fragments depends on the order of the column names you inputed. For example, in the figure above, the sequence used for BLAST search would be fwr1 + cdr1 + fwr2 + cdr2 + fwr3 + cdr3 + fwr4.
 
