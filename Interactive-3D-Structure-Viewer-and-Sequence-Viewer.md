@@ -17,8 +17,8 @@ To enable this tab, one entry in the "Antibody Information" tab in the [[Antibod
 The coloring scheme and the option to download the structure are listed below the viewer.
 
 Please see the demonstration below.
- 
-![](images/struc_view_demo.gif)
+
+<p align="center"><img src="images/struc_view_demo.gif" width="560"></p> 
 
 The structure viewer is interactive with all the tabs in [[Antibody Information]] panel.
 
@@ -28,13 +28,9 @@ The structure viewer is interactive with all the tabs in [[Antibody Information]
 
 To enable this tab, one entry in the "Antibody Information" tab in the [[Antibody Information]] panel must be selected.
 
-By first hitting the "Show" button in the table, then selecting the "Sequence Coverage" tab, you would be able to see something like this:
-
 <p align="center">[[images/seq_cov_viewer.png | width = 680px]] </p>
 
-Here, "atomic corrdinate (HC)" refers to the sequence of heavy chain constant region, directly extracted from PDB file. "authour-submitted sequence (HC)" is the heavy chain constant region sequence downloaded from PDBe API. And in the third row, the matched reference allele labeled with the domain (region) name is specified. In some cases, the sequence coverage for the atomic sequence and author-submitted sequence differs, like the example shown below (7c2l_HL). 
-
-<p align="center">[[images/seq_cov_2.png | width = 680px]] </p>
+Here, "atomic corrdinate (HC)" refers to the sequence of heavy chain constant region, directly extracted from PDB file. "authour-submitted sequence (HC)" is the heavy chain constant region sequence downloaded from PDBe API. And in the first row, the matched reference allele labeled with the domain (region) name is specified. In some cases, the sequence coverage for the atomic sequence and author-submitted sequence differs, like the example shown above (7c2l_HL). 
 
 In 7c2l_HL, the HC seq with atomic coordinate covers only CH1, while the author-submitted sequence (HC) covers all the domains of IgG1. One would classify the 7c2l_HL as full antibody if judged by author-submitted sequence (i.e. the sequence directly downloaded from PDBe API). Thus, in VCAb, coordinate sequence is applied for the structural coverage assignment, and 7c2l_HL would be correctly assigned as "Fab". 
 
@@ -43,3 +39,6 @@ In 7c2l_HL, the HC seq with atomic coordinate covers only CH1, while the author-
 ## Sequence numbering
 
 To enable this tab, one entry in the "Antibody Information" tab in the [[Antibody Information]] panel must be selected.
+
+<p align="center"><img src="images/seq_num_demo.gif" width="560"></p> 
+
