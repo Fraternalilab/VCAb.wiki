@@ -1,5 +1,8 @@
+In this panel, three tabs are available:
+
 1. <a href="#struc">Structure Viewer</a>
-1. <a href="#seq_cov">Sequence Coverage Viewer</a>
+1. <a href="#seq_cov">Sequence Coverage</a>
+1. <a href="#seq_num">Sequence numbering</a>
 
 <a name="struc" />
 
@@ -17,9 +20,11 @@ Please see the demonstration below.
  
 ![](images/struc_view_demo.gif)
 
+The structure viewer is interactive with all the tabs in [["Antibody Information"]] panel
+
 <a name="seq_cov" />
 
-## Sequence Coverage Viewer
+## Sequence Coverage
 
 By first hitting the "Show" button in the table, then selecting the "Sequence Coverage" tab, you would be able to see something like this:
 
@@ -31,3 +36,5 @@ Here, "atomic corrdinate (HC)" refers to the sequence of heavy chain constant re
 
 In 7c2l_HL, the HC seq with atomic coordinate covers only CH1, while the author-submitted sequence (HC) covers all the domains of IgG1. One would classify the 7c2l_HL as full antibody if judged by author-submitted sequence (i.e. the sequence directly downloaded from PDBe API). Thus, in VCAb, coordinate sequence is applied for the structural coverage assignment, and 7c2l_HL would be correctly assigned as "Fab". 
 
+<a name="seq_num"/>
+## Sequence numbering
