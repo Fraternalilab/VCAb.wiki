@@ -81,12 +81,15 @@ The Fab contact map is interactive with the 3D structural viewer. If the user dr
 ![](images/contact_map_3d_viewer.gif)
 
 <a name="inter_residues" />
-## H-L interface residues
+
+##  H-L interface residues
 
 To enable this tab, one entry in the "Antibody Information" tab must be selected.
+
 ![](images/inter_residue_demo.gif)
 
 <a name="disulfide" />
+
 ## Disulfide Bond
 To enable this tab, one entry in the "Antibody Information" tab must be selected.
 ![](images/disulfide_demo.gif)
