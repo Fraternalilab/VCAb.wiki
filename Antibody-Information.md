@@ -69,7 +69,15 @@ All the values of columns in ___italics___ are acquired from [PDBeAPI](https://w
 ## Fab H-L contact map
 
 To enable this tab, one entry in the "Antibody Information" tab must be selected.
+
+In this tab, a Fab contact map would be shown, with residues of heavy chain (numbered under IMGT scheme) as the x-axis, and residues of light chain as the y-axis. The map is colored by the distance between C$\alpha$, with the shorteset distance as the darkest orange. Thus, two dark orange square along the diagnol represents the contact map between VH-VL (lower left) and CH1-CL(upper right).
+
+The button ___Hide non-interface residues___ would hide all the non-interface residues in the matrix and highlight only the H:L residue pairs if both residues are identified to be involved in H-L interface (Please see the demo below). 
+
+If you hover on the points on the contact map, the information about the H & L residues corresponding to this point would be shown, including the name of residue, IMGT numbering, distance between C$\alpha$s, and if both residues are involved in H-L interface.(Please see the demo below) 
 ![](images/contact_map_demo.gif)
+
+The Fab contact map is interactive with the 3D structural viewer. If the user drag a box on the contact map to select the residues, structure shown in the 3D structure viewer would be automatically zoomed into the selected residues, with the interface residues highlighted and shown in ball-and-stick.
 ![](images/contact_map_3d_viewer.gif)
 
 <a name="inter_residues" />
