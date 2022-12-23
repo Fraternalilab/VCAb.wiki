@@ -75,7 +75,10 @@ In this tab, a Fab contact map would be shown, with residues of heavy chain (num
 The button ___Hide non-interface residues___ would hide all the non-interface residues in the matrix and highlight only the H:L residue pairs if both residues are identified to be involved in H-L interface (Please see the demo below). 
 
 If you hover on the points on the contact map, the information about the H & L residues corresponding to this point would be shown, including the name of residue, IMGT numbering, distance between C$\alpha$s, and if both residues are involved in H-L interface.(Please see the demo below) 
+
+<img src="images/contact_map_demo.gif" width="48">
 ![](images/contact_map_demo.gif =250*250)
+
 
 The Fab contact map is interactive with the 3D structural viewer. If the user drag a box on the contact map to select the residues, structure shown in the 3D structure viewer would be automatically zoomed into the selected residues, with the interface residues highlighted and shown in ball-and-stick.
 ![](images/contact_map_3d_viewer.gif)
