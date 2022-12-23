@@ -8,7 +8,7 @@ In this panel, three tabs are available:
 
 ## Structure Viewer
 
-To enable this tab, one entry in the "Antibody Information" tab in the [Antibody Information](Antibody Information#ab_info) panel must be selected. The structural viewer has two modes. 
+To enable this tab, one entry in the "Antibody Information" tab in the [Antibody Information]([[Antibody Information#ab_info]]) panel must be selected. The structural viewer has two modes. 
 
 1. By default, only the H-L chain pair of the antibody indicated in the iden_code would be shown. You can roate, zoom in/out the displayed structure 
 
