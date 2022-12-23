@@ -8,7 +8,7 @@ In this panel, three tabs are available:
 
 ## Structure Viewer
 
-To enable this tab, one entry in the "Antibody Information" tab in the [Antibody Information[Antibody Information#ab_info]] panel must be selected. The structural viewer has two modes. 
+To enable this tab, one entry in the "Antibody Information" tab in the [[Antibody Information]] panel must be selected. The structural viewer has two modes. 
 
 1. By default, only the H-L chain pair of the antibody indicated in the iden_code would be shown. You can roate, zoom in/out the displayed structure 
 
@@ -26,6 +26,8 @@ The structure viewer is interactive with all the tabs in [[Antibody Information]
 
 ## Sequence Coverage
 
+To enable this tab, one entry in the "Antibody Information" tab in the [[Antibody Information]] panel must be selected.
+
 By first hitting the "Show" button in the table, then selecting the "Sequence Coverage" tab, you would be able to see something like this:
 
 <p align="center">[[images/seq_cov_viewer.png | width = 680px]] </p>
@@ -37,4 +39,7 @@ Here, "atomic corrdinate (HC)" refers to the sequence of heavy chain constant re
 In 7c2l_HL, the HC seq with atomic coordinate covers only CH1, while the author-submitted sequence (HC) covers all the domains of IgG1. One would classify the 7c2l_HL as full antibody if judged by author-submitted sequence (i.e. the sequence directly downloaded from PDBe API). Thus, in VCAb, coordinate sequence is applied for the structural coverage assignment, and 7c2l_HL would be correctly assigned as "Fab". 
 
 <a name="seq_num"/>
+
 ## Sequence numbering
+
+To enable this tab, one entry in the "Antibody Information" tab in the [[Antibody Information]] panel must be selected.
