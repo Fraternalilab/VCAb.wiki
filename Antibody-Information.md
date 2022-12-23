@@ -76,7 +76,7 @@ The button ___Hide non-interface residues___ would hide all the non-interface re
 
 If you hover on the points on the contact map, the information about the H & L residues corresponding to this point would be shown, including the name of residue, IMGT numbering, distance between C&alpha;s, and if both residues are involved in H-L interface.(Please see the demo below) 
 
-<img src="images/contact_map_demo.gif" width="360">
+<p align="center"><img src="images/contact_map_demo.gif" width="560"></p>
 
 
 The Fab contact map is interactive with the 3D structural viewer. If the user drag a box on the contact map to select the residues, structure shown in the 3D structure viewer would be automatically zoomed into the selected residues, with the interface residues highlighted and shown in ball-and-stick.
