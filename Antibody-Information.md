@@ -1,4 +1,4 @@
-Antibody Information panel contains four tabs:
+Antibody Information panel contains four tabs, all of them are interactive with the 3D structural viewer:
 
 1. <a href="#ab_info">Antibody information</a>
 1. <a href="#contact_map">Fab H-L contact map</a>
@@ -27,14 +27,14 @@ The Antibody Information tab displays the search results given the input specifi
 |heavy_vgene | The V gene of the heavy chain identified by BLAST against the V gene alleles for all the species|
 |light_vgene | The V gene of the light chain identified by BLAST against the V gene alleles for all the species|
 | antigen_chain | Chain identifier in the PDB entry corresponding to the antigen *bound by the listed heavy-light chain pair*. If multi-chain antigen, chain IDs are delimited by the pipe symbol. For antibody-only structures, this column will be empty. |
-| __antigen_type__ | Molecule type (protein / carbohydrate / nucleic acid ) of the corresponding antigen listed in antigen_chain. |
-| __antigen_description__ | Molecule name of the chain corresponding to the antigen. Empty if the structure does not contain antigen. |
-| __release-date__ | The 'DATE' entry in the PDB file. |
-| __resolution__ | Resolution in Angstrom of the structure. |
-| __method__ | Method of experimental structure determination |
-| __H_seq__ | Author-submitted sequence of the Heavy chain queried from the PDBe Application Programming Interface (API). |
+| ___antigen_type___ | Molecule type (protein / carbohydrate / nucleic acid ) of the corresponding antigen listed in antigen_chain. |
+| ___antigen_description___ | Molecule name of the chain corresponding to the antigen. Empty if the structure does not contain antigen. |
+| ___release-date___ | The 'DATE' entry in the PDB file. |
+| ___resolution___ | Resolution in Angstrom of the structure. |
+| ___method___ | Method of experimental structure determination |
+| ___H_seq___ | Author-submitted sequence of the Heavy chain queried from the PDBe Application Programming Interface (API). |
 | H_coordinate_seq |Sequence with ATOM coordinates found in the heavy chain in the PDB file. | 
-| __L_seq__ | Author-submitted sequence of the Light chain queried from the PDBe Application Programming Interface (API). |
+| ___L_seq___ | Author-submitted sequence of the Light chain queried from the PDBe Application Programming Interface (API). |
 | L_coordinate_seq | Sequence with ATOM coordinates found in the light chain in the PDB file. | 
 | iden_code | Format: pdb_HL, where 'pdb' is the PDB identifier, and 'H' and 'L' are the first listed heavy and light chains in columns Hchain and Lchain for this given entry respectively. |
 | Htype | Heavy chain isotype and allele for the best-scoring BLAST alignment between the CH sequence and the IMGT reference allele set. The percentage identity from BLAST is also given. | 
@@ -42,7 +42,7 @@ The Antibody Information tab displays the search results given the input specifi
 | LSubtype | CL gene parsed from the column 'Ltype'. |
 | Alternative_Htype | list of alignments to isotypes/alleles other than the one given in 'Htype', but with identical BLAST scores. |
 | Alternative_Ltype | list of alignments to isotypes/alleles other than the one given in 'Ltype', but with identical BLAST scores. |
-| __carbohydrate__ | Full name of carbohydrate ligands found in the PDB structure. The associated chain identifiers are listed. |
+| ___carbohydrate___ | Full name of carbohydrate ligands found in the PDB structure. The associated chain identifiers are listed. |
 | align_info | Details of the alignment for the allele given in 'Htype'. Format: [(region in H coordinate sequence), (region in reference H allele sequence), [CH domain, % of domain covered in structure, % of CH region in structure belonging to the domain) ]] |
 | Domains in HC | A verbal description of the % covered statistics given in column 'align_info'. |
 | Structural Coverage | Classification into 'Fab' or 'Full antibody'. | 
@@ -62,21 +62,24 @@ The Antibody Information tab displays the search results given the input specifi
 | elbow_angle | Calculation of the elbow angle (i.e. torsion angle between two pseudoaxes defined on the H and L chains in a Fab) performed following method described in [Fernández-Quintero et al. Front Immunol 2020](https://doi.org/10.3389/fmolb.2020.609088). |
 | CH1-CL_interface_angle | Calculation of CH1-CL interface packing angle performed following method described in [Fernández-Quintero et al. Front Immunol 2020](https://doi.org/10.3389/fmolb.2020.609088). |
 
-All the values of columns in __bold__ are acquired from [PDBeAPI](https://www.ebi.ac.uk/pdbe/api/doc/)
+All the values of columns in ___italics___ are acquired from [PDBeAPI](https://www.ebi.ac.uk/pdbe/api/doc/)
 
 <a name="contact_map" />
 
 ## Fab H-L contact map
 
-<p align="center">[[images/contact_map_panel.png | width = 680px]] </p>
+To enable this tab, one entry in the "Antibody Information" tab must be selected.
+![](images/contact_map_demo.gif)
+![](images/contact_map_3d_viewer.gif)
 
 <a name="inter_residues" />
 ## H-L interface residues
 
-<p align="center">[[images/inter_residues_panel.png | width = 680px]] </p>
+To enable this tab, one entry in the "Antibody Information" tab must be selected.
+![](images/inter_residue_demo.gif)
 
 <a name="disulfide" />
 ## Disulfide Bond
-<p align="center">[[images/disulfide_panel.png | width = 680px]] </p>
-
+To enable this tab, one entry in the "Antibody Information" tab must be selected.
+![](images/disulfide_demo.gif)
  
