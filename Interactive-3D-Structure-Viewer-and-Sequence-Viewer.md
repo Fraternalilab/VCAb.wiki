@@ -42,3 +42,4 @@ To enable this tab, one entry in the "Antibody Information" tab in the [[Antibod
 
 <p align="center"><img src="images/seq_num_demo.gif" width="560"></p> 
 
+All the sequence is number under IMGT scheme (for both V and C regions). If you hover on the residue, the numbering information would be displayed. You can switch between heavy and light chain sequences by selecting options under __Choose the sequence to display__.
