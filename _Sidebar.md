@@ -1,5 +1,5 @@
 * [Home](https://github.com/Fraternalilab/VCAb/wiki)
 * [Query Input](https://github.com/Fraternalilab/VCAb/wiki/Query-Input)
 * [Antibody Information](https://github.com/Fraternalilab/VCAb/wiki/Antibody-Information)
-* [Interactive 3D Structure Viewer and Sequence Viewer](https://github.com/Fraternalilab/VCAb/wiki/Interactive-3D-Structure-Viewer-and-Sequence-Viewer)
+* [In silico mutational scanning profile](https://github.com/Fraternalilab/VCAb/wiki/In-silico-mutational-scanning-profile)
 * [Antibody structural space](https://github.com/Fraternalilab/VCAb/wiki/Antibody-structural-space)

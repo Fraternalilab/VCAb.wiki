@@ -2,7 +2,7 @@
 
 ___V and C region bearing antibody Web Interface___
 
-VCAb is a web application to investigate antibody isotypes structural features, bridging antibody sequence repertoire acquired via next generation sequencing to the available antibody structural space of __structures covering both V and C region__. Antibody structures in VCAb are clearly annotated with isotype, light chain type, structural coverage, and information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface.
+VCAb is a web application to investigate antibody isotypes structural features, bridging antibody sequence repertoire acquired via next generation sequencing to the available antibody structural space of __structures covering both V and C region__. Antibody structures in VCAb are clearly annotated with isotype, light chain type, structural coverage, information (such as interface residues, CH1-CL torsion angles) related with CH1-CL interface, and ___in silico___ mutational scanning profiles.
 
 VCAb is now available [online](https://fraternalilab.cs.ucl.ac.uk/VCAb/). Users can search for antibodies of their interest, then view and inspect annotations and structures of them interactively.
 
@@ -13,6 +13,7 @@ As indicated in the navigation bar, four pages are available in VCAb.
 1. <a href="#search">The search page</a>
 1. <a href="#statistics">The statistics page</a>
 1. <a href="#download">The download page</a>
+1. <a href="#documentation">The documentation page</a>
 1. <a href="#about">The about page</a>
 
 [[images/nav_bar.png]]
@@ -39,11 +40,14 @@ This page summarizes the statistics of available antibodies in current released 
 
 In this page, you can download the annotations for all the antibodies in VCAb. All the sequence in VCAb of both V and C regions are numbered under IMGT scheme, using [ANARCI_vc](https://github.com/Fraternalilab/ANARCI_vc), a package modified from [ANARCI](https://github.com/oxpig/ANARCI) to enable both V and C numbering. All the numbered sequence in VCAb can be downloaded here.
 
+<a name="documentation" />
+
+## The documentation page
+This page is a copy of this github wiki.
+
 <a name="about" />
-
 ## The about page
-
-This page included a brief introduction of VCAb database. A link to this documentation is also provided.
+This page included a brief introduction of VCAb web tool. Way to cite VCAb is also provided here.
 
 
 
