@@ -43,5 +43,5 @@ POPScomp is used to identify the CH1-CL interface residues. ([POPScomp github](h
 
 <a name="mut_scan" />
 ## Mutational scanning tools
-Please check [[In silico mutational scanning]]
+Please check [[In silico mutational scanning profile]]
 
