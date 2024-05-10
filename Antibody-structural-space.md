@@ -1,10 +1,12 @@
-[[images/generation_flow_chart.png]]
+![supp-data_collect_pipline](https://github.com/Fraternalilab/VCAb/assets/72282302/ecdfba44-dbcd-4e37-8a4d-adc46607c50b)
+
 The process of the assembling of antibody structural space in VCAb is shown above. Please notice all the structures are __experimental__ structures containing __both V and C regions__. During this process, several data sources/tools are applied:
 1. <a href="#pdb">PDB (Protein Data Bank)</a>
 1. <a href="#anrci_vc">ANARCI_vc </a>
 1. <a href="#imgt">IMGT</a>
 1. <a href="#blast">BLAST</a>
 1. <a href="#popscomp">POPScomp</a>
+1. <a href="#mut_scan">Mutational scanning tools</a>
 
 
 <a name="pdb" />
@@ -38,4 +40,7 @@ The alleles downloaded from IMGT are collapsed based on if they have the same am
 ## POPScomp
 
 POPScomp is used to identify the CH1-CL interface residues. ([POPScomp github](https://github.com/Fraternalilab/POPScomp), Publication: [Kleinjung and Fraternali, 2005](https://academic.oup.com/nar/article/33/suppl_2/W342/2505456))
+
+## Mutational scanning tools
+Check [this page]()
 
